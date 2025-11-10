@@ -1,0 +1,5 @@
+{
+  "name": "Assistente Raccolta Rifiuti",
+  "description": "Un'applicazione che ti aiuta a gestire la raccolta differenziata. Puoi aggiungere, modificare o eliminare i giorni di raccolta e verificare quale rifiuto conferire in un determinato giorno.",
+  "requestFramePermissions": []
+}
